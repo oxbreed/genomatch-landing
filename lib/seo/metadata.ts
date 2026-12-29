@@ -152,14 +152,14 @@ export function rootMetadata(): Metadata {
       siteName: SITE_NAME,
       title: SITE_DEFAULT_TITLE,
       description:
-        'Find love without leaving your family\u2019s future to chance. GenoMatch matches you with genetically compatible partners across Nigeria and the African diaspora.',
+        'Coming soon: privacy-first, genotype-aware dating for Nigeria and the African diaspora.',
       images: [DEFAULT_OG_IMAGE],
     },
     twitter: {
       card: 'summary_large_image',
       title: SITE_DEFAULT_TITLE,
       description:
-        'Find love without leaving your family\u2019s future to chance. Built for Nigeria and the African diaspora.',
+        'Coming soon: genotype-aware dating with mutual consent.',
       images: [DEFAULT_OG_IMAGE.url],
       creator: SITE_TWITTER,
     },

@@ -3,11 +3,11 @@
 export const SITE_URL = 'https://www.genomatch.app' as const
 export const SITE_NAME = 'GenoMatch' as const
 export const SITE_LEGAL_NAME = 'GenoMatch Ltd' as const
-export const SITE_TAGLINE = 'Connecting Hearts. Aligning Genes.' as const
+export const SITE_TAGLINE = 'Find love first. Share your genotype only when you both agree.' as const
 export const SITE_DEFAULT_TITLE =
-  "GenoMatch | The World's First Genotype Aware Dating App" as const
+  "GenoMatch | Privacy-First, Genotype-Aware Dating" as const
 export const SITE_DEFAULT_DESCRIPTION =
-  'GenoMatch is the world\u2019s first genotype-aware dating app for West Africa and the African diaspora. Match on sickle cell genotype compatibility (AA, AS, SS, AC) and build intentional, informed love stories.' as const
+  'Find love first. Share your genotype only when you both agree. Coming soon: privacy-first, genotype-aware dating for adults in West Africa and the African diaspora.' as const
 
 export const SITE_EMAIL = 'hello@genomatch.app' as const
 export const SITE_TWITTER = '@genomatch' as const
@@ -18,7 +18,7 @@ export const DEFAULT_OG_IMAGE = {
   url: `${SITE_URL}/genomatch-og.png`,
   width: 1200,
   height: 630,
-  alt: 'GenoMatch: Connecting Hearts. Aligning Genes.',
+  alt: 'GenoMatch: Find love first. Share your genotype only when you both agree.',
 } as const
 
 /** High-signal keywords only — Google largely ignores meta keywords; keep this focused. */

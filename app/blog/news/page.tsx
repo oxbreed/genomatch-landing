@@ -95,7 +95,7 @@ export default function ScdNewsPage() {
             marginBottom: '8px',
           }}
         >
-          Connecting Hearts. Aligning Genes.
+          Find love first. Share your genotype only when you both agree.
         </p>
         <p style={{ color: TEXT_SOFT, fontSize: '12px', fontFamily: BODY }}>
           © {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria
