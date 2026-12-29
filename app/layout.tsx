@@ -34,6 +34,9 @@ export default function RootLayout({
           Skip to main content
         </a>
         <JsonLd data={siteGraphJsonLd()} />
+        <div role="note" className="px-4 py-2 text-center text-xs font-medium" style={{ background: "#FAF8F5", color: "#8A1932", borderBottom: "1px solid rgba(200,16,46,0.12)" }}>
+          Coming soon. Product features described here refer to our planned public release.
+        </div>
         {children}
         <Suspense fallback={null}>
           <ScdNewsTicker />

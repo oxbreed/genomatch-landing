@@ -1021,11 +1021,11 @@ function QuoteBlock() {
       <CornerAccents />
       <DiamondRule className="mb-7 opacity-75" />
       <p className="quote-lead mx-auto max-w-md">
-        Every major dating app optimises for attraction.
+        Meeting someone is your choice.
       </p>
       <QuoteDivider />
       <p className="quote-punchline mx-auto max-w-md">
-        <span className="gold-accent">GenoMatch optimises for outcomes.</span>
+        <span className="gold-accent">Sharing sensitive information should be too.</span>
       </p>
       <p className="quote-promise mt-6">The GenoMatch Promise</p>
     </blockquote>
@@ -1044,7 +1044,7 @@ export default function Home() {
     { href: "/contact", label: "Contact" },
   ];
 
-  const trustBadges = ["Matching grounded in science", "Private and secure", "Built for Africa and the diaspora"];
+  const trustBadges = ["Mutual consent", "Genotype stays private", "Built for Africa and the diaspora"];
 
   const homepageSources = getSources(SOURCE_SETS.homepageStats);
 
@@ -1055,9 +1055,9 @@ export default function Home() {
   ];
 
   const steps = [
-    { step: "01", title: "Enter your genotype", body: "Share your sickle cell status securely. Your data stays private and in your control." },
-    { step: "02", title: "Discover compatible matches", body: "Meet people aligned with your values and genetic compatibility, before feelings run deep." },
-    { step: "03", title: "Connect with confidence", body: "Start conversations knowing you've addressed what matters for your future family." },
+    { step: "01", title: "Create your profile", body: "Introduce yourself and enter your self-reported genotype privately." },
+    { step: "02", title: "Meet and match", body: "Get to know people through profiles and conversation. Genotype is not shown or used to rank Discover profiles." },
+    { step: "03", title: "Choose to share together", body: "After a match, both people must agree before viewing private genotype results. Either can withdraw at any time." },
   ];
 
   return (
@@ -1177,26 +1177,25 @@ export default function Home() {
               </div>
             </div>
             <p className="rise rise-1 eyebrow-pill mb-6 inline-block rounded-full px-5 py-2 text-[0.6875rem] font-medium uppercase">
-              Genotype aware dating
+              Coming soon · Privacy-first, genotype-aware dating
             </p>
             <h1
               className="rise rise-2 font-bold leading-[1.04]"
               style={{
                 ...displayStyle,
                 fontWeight: 700,
-                fontSize: "clamp(2.75rem, 5.8vw, 4.35rem)",
+                fontSize: "clamp(2.25rem, 5vw, 3.8rem)",
               }}
             >
-              <span className="headline-gloss">The World&apos;s First </span>
-              <span className="gold-accent">Genotype Aware</span>
-              <span className="headline-gloss"> Dating App</span>
+              <span className="headline-gloss">Find love first. </span>
+              <span className="gold-accent">Share your genotype</span>
+              <span className="headline-gloss"> only when you both agree.</span>
             </h1>
             <p
               className="rise rise-3 mx-auto mt-6 max-w-2xl text-lg font-light leading-relaxed sm:text-xl"
               style={{ color: TEXT_SOFT }}
             >
-              Find love without leaving your family&apos;s future to chance.
-              Built for anyone who values informed love.
+              Our upcoming app is designed for meaningful connections, with private genotype sharing only after mutual consent.
             </p>
 
             <div className="rise rise-3 mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -1331,33 +1330,23 @@ export default function Home() {
               <DiamondRule className="mx-auto mb-8 max-w-xs" />
               <SectionLabel>The product</SectionLabel>
               <h2 className="text-3xl font-bold sm:text-4xl" style={{ ...headingStyle, color: LOGO_RED }}>
-                Compatibility, at first glance.
+                Your connection comes first.
               </h2>
               <p className="mx-auto mt-5 max-w-md leading-relaxed" style={{ color: TEXT_SOFT }}>
-                Every profile carries a genotype badge, and every match a compatibility
-                score. The most important conversation starts before the first message,
-                quietly and without awkwardness.
+                Genotype is private during discovery. After a mutual match, you can request sharing. Only when both people agree can they view educational inheritance estimates; either can withdraw at any time.
               </p>
               <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed" style={{ color: METALLIC_STEEL }}>
                 Launching soon on iOS and Android.
               </p>
-              <div className="relative mx-auto mt-8 w-full max-w-[260px] sm:max-w-[280px]">
-                <div
-                  className="pointer-events-none absolute -inset-10"
-                  style={{ background: `radial-gradient(circle, rgba(212,175,55,0.12) 0%, transparent 68%)` }}
-                  aria-hidden
-                />
-                <div className="phone-glass relative">
-                  <Image
-                    src="/genomatch-app-onboarding-v2.png"
-                    alt="GenoMatch onboarding: science-led matching and genotype-aware compatibility"
-                    width={472}
-                    height={1024}
-                    sizes="280px"
-                    className="relative w-full"
-                    priority
-                  />
-                </div>
+              <div className="mx-auto mt-8 max-w-md rounded-3xl border p-6 text-left shadow-sm" style={{ backgroundColor: "#FFFFFF", borderColor: `${LOGO_GOLD}55` }}>
+                <p className="text-xs font-medium uppercase tracking-widest" style={{ color: TEXT_SOFT }}>Private sharing · How it works</p>
+                <h3 className="mt-3 text-xl font-semibold" style={{ color: LOGO_RED }}>Both people choose</h3>
+                <ol className="mt-4 space-y-3 text-sm leading-relaxed" style={{ color: TEXT_SOFT }}>
+                  <li>1. Request genotype sharing after you match.</li>
+                  <li>2. Both people agree before opening the report.</li>
+                  <li>3. Either person can withdraw and close access.</li>
+                </ol>
+                <p className="mt-5 border-t pt-4 text-xs leading-relaxed" style={{ borderColor: `${LOGO_GOLD}55`, color: TEXT_SOFT }}>Self-reported information and educational estimates. Not a medical diagnosis or a substitute for laboratory testing and genetic counselling.</p>
               </div>
             </Reveal>
           </div>
@@ -1382,7 +1371,7 @@ export default function Home() {
                 How it works
               </h2>
               <p className="mx-auto mt-4 max-w-xl leading-relaxed" style={{ color: TEXT_SOFT }}>
-                Three simple steps to match with clarity, compassion, and confidence.
+                Three steps to connect, with privacy and choice at the centre.
               </p>
             </Reveal>
 
@@ -1512,10 +1501,10 @@ export default function Home() {
                   aria-hidden
                 />
                 <Image
-                  src="/genomatch-coming-soon-v2.jpg"
-                  alt="GenoMatch coming soon on iOS and Android — where hearts align and futures bloom"
-                  width={1024}
-                  height={1024}
+                  src="/genomatch-og.png"
+                  alt="GenoMatch red and gold brand mark"
+                  width={1200}
+                  height={630}
                   sizes="(max-width: 1024px) 300px, 340px"
                   className="relative w-full rounded-2xl"
                   style={{ boxShadow: shadowDeep }}
@@ -1556,7 +1545,7 @@ export default function Home() {
             </p>
           </div>
           <p className="gold-accent text-sm font-medium tracking-[0.16em]">
-            Connecting Hearts. Aligning Genes.
+            Find love first. Share your genotype only when you both agree.
           </p>
           <DiamondRule className="max-w-[12rem] opacity-50" />
           <div className="flex flex-wrap items-center justify-center gap-x-4 gap-y-2 text-sm leading-relaxed">
@@ -1572,6 +1561,12 @@ export default function Home() {
               Instagram
             </a>
           </div>
+          <nav aria-label="Legal and support" className="flex flex-wrap justify-center gap-x-5 gap-y-2 text-sm">
+            <Link href="/privacy" className="footer-link">Privacy Policy</Link>
+            <Link href="/terms" className="footer-link">Terms of Service</Link>
+            <Link href="/support" className="footer-link">Support</Link>
+            <Link href="/delete-account" className="footer-link">Delete account</Link>
+          </nav>
           <p className="text-xs font-light tracking-wide" style={{ color: FOOTER_MUTED }}>
             © {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria
           </p>

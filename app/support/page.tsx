@@ -8,7 +8,7 @@ const HEADING = 'Georgia, serif';
 export const metadata: Metadata = buildMetadata({
   title: 'Support',
   description:
-    'Get help with your GenoMatch account, report a member, ask about genotype matching, or reach the team.',
+    'Get help with your GenoMatch account, report a member, ask about private genotype sharing, or reach the team.',
   path: '/support',
 });
 
@@ -29,11 +29,11 @@ const topics = [
   },
   {
     title: 'Change your genotype',
-    body: 'Profile tab, then edit your genotype. If your city is locked after verification, email us and we will unlock it.',
+    body: 'Profile tab, then edit your genotype. In the planned public release, changes will invalidate existing sharing consent and require fresh agreement.',
   },
   {
     title: 'Something looks wrong in a compatibility result',
-    body: 'Tell us the two genotypes and what you saw. GenoMatch shows educational information only and is not a substitute for a lab test or a genetic counsellor, but we do want to know about mistakes.',
+    body: 'Tell us what went wrong without sending your genotype or your match’s genetic information by email. GenoMatch shows educational information only and is not a substitute for a lab test or genetic counselling.',
   },
 ];
 

@@ -85,9 +85,9 @@ export default function Partners() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(260px, 1fr))', gap: '24px' }}>
             {[
               { title: 'Reach', body: `GenoMatch targets ${SCD_STATS.africaMobileInternetUsers}+ mobile internet users across Africa (GSMA, 2024), centred on Nigeria, the world's largest sickle cell burden, and extending to the African diaspora in the UK, US, and Canada. Our users are educated, intentional singles actively seeking serious relationships.` },
-              { title: 'Impact', body: 'Every partnership directly contributes to reducing sickle cell disease incidence. This is measurable, reportable public health impact that aligns with SDG 3, Good Health and Well Being.' },
-              { title: 'First Mover', body: 'GenoMatch is the first and only genotype aware dating platform in the world. Partnering now positions your organisation at the forefront of a global health technology movement.' },
-              { title: 'Data & Research', body: 'With user consent, GenoMatch can provide anonymised genotype distribution data across Nigeria and the diaspora, valuable for research, policy, and public health planning.' },
+              { title: 'Impact', body: 'Partnerships can help expand access to trustworthy sickle cell education and informed conversations, in line with SDG 3, Good Health and Well Being.' },
+              { title: 'Distinctive Approach', body: 'GenoMatch is designed to combine dating with voluntary private genotype conversations after a match. Partnerships can support awareness and education.' },
+              { title: 'Data & Research', body: 'We welcome research and education discussions. User genetic information is not available to partners through the dating platform.' },
               { title: 'Community Trust', body: 'Our platform is built on trust. A partnership with GenoMatch signals to millions of Nigerians that your organisation is invested in their health and their future.' },
               { title: 'Media & Visibility', body: 'GenoMatch is a compelling story of science, love, and African health innovation. Partner organisations benefit from shared media coverage and brand association.' },
             ].map((item, i) => (
@@ -112,11 +112,11 @@ export default function Partners() {
             How we can work together
           </h2>
           {[
-            { type: 'Health Organisation', desc: 'WHO, UNICEF, Sickle Cell Society, hospitals, and health ministries. We offer joint awareness campaigns, data sharing agreements, and research opportunities.' },
+            { type: 'Health Organisation', desc: 'WHO, UNICEF, Sickle Cell Society, hospitals, and health ministries. Potential collaborations include joint awareness campaigns and educational resources.' },
             { type: 'NGO & Charity', desc: 'Sickle cell charities, family health organisations, and diaspora community groups. We offer platform integration, referral partnerships, and educational content created together.' },
-            { type: 'Research Institution', desc: 'Universities, medical schools, and research bodies. Access to anonymised genotype data, joint publications, and platform integration for research studies.' },
+            { type: 'Research Institution', desc: 'Universities, medical schools, and research bodies. Joint educational publications and research discussions, subject to appropriate ethical and privacy review.' },
             { type: 'Corporate & CSR', desc: 'Companies with CSR commitments to African health and family wellbeing. Sponsorship opportunities, employee benefit packages, and brand association with a purpose driven platform.' },
-            { type: 'Government & Policy', desc: 'Health ministries and public health agencies in Nigeria and the diaspora. Policy advisory partnerships, national awareness campaign integration, and data for health planning.' },
+            { type: 'Government & Policy', desc: 'Health ministries and public health agencies in Nigeria and the diaspora. Policy discussions and national awareness campaigns.' },
           ].map((item, i) => (
             <div key={i} style={{ borderBottom: `1px solid rgba(200,16,46,0.1)`, padding: '32px 0' }}>
               <h3 style={{ color: LOGO_RED, fontSize: '20px', fontWeight: 700, marginBottom: '12px' }}>{item.type}</h3>
@@ -198,7 +198,7 @@ export default function Partners() {
 
       {/* Footer */}
       <footer style={{ background: WHITE, padding: '40px 24px', textAlign: 'center', borderTop: '1px solid rgba(200,16,46,0.1)' }}>
-        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Connecting Hearts. Aligning Genes.</p>
+        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
         <p style={{ color: TEXT_SOFT, fontSize: '12px', fontFamily: BODY }}>© {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria</p>
       </footer>
 

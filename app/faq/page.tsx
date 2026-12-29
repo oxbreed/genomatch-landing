@@ -10,7 +10,7 @@ import { LOGO_RED, LOGO_RED_DEEP, CREAM, LOGO_GOLD, METALLIC_STEEL, WHITE, TEXT_
 export const metadata = buildMetadata({
   title: 'Frequently Asked Questions',
   description:
-    'Answers about GenoMatch genotype matching, availability in Nigeria, supported genotypes (AA, AS, SS, AC), data privacy, and what makes genotype-aware dating different.',
+    'Answers about GenoMatch private genotype sharing, availability in Nigeria, supported genotypes (AA, AS, AC, SS, SC, CC), data privacy, and what makes genotype-aware dating different.',
   path: '/faq',
 })
 
@@ -59,7 +59,7 @@ export default function FAQ() {
       </section>
 
       <footer style={{ background: WHITE, padding: '40px 24px', textAlign: 'center', borderTop: '1px solid rgba(200,16,46,0.1)' }}>
-        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Connecting Hearts. Aligning Genes.</p>
+        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
         <p style={{ color: TEXT_SOFT, fontSize: '12px', fontFamily: BODY }}>© {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria</p>
       </footer>
     </div>
