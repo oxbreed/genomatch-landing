@@ -81,11 +81,10 @@ export function softwareApplicationJsonLd(): JsonLd {
     publisher: { '@id': `${SITE_URL}/#organization` },
     inLanguage: 'en',
     featureList: [
-      'Genotype-aware matching (AA, AS, SS, AC)',
-      'Sickle cell disease compatibility scoring',
-      'Profile genotype verification',
-      'Encrypted genotype health data',
-      'NDPA 2023 Nigeria data protection compliant',
+      'Adult dating profiles and mutual matching',
+      'Private pair-specific genotype sharing with mutual consent',
+      'Withdrawable sharing consent',
+      'Educational inheritance estimates based on self-reported genotypes',
       'West Africa and diaspora focused',
     ],
     about: [

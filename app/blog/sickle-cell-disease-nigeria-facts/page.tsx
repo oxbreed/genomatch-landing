@@ -90,7 +90,7 @@ export default function Article3() {
 
           <h2 style={{ color: LOGO_RED, fontSize: '1.6rem', fontWeight: 700, margin: '48px 0 16px', fontFamily: 'Georgia, serif' }}>What can be done</h2>
           <p style={{ marginBottom: '24px' }}>The medical community has known for decades that sickle cell disease is preventable through genotype aware family planning. The challenge has never been the science. It has been the culture, the reluctance to have the conversation early, the stigma around SS, the lack of accessible tools to make genotype awareness part of everyday life.</p>
-          <p style={{ marginBottom: '24px' }}>This is what GenoMatch is changing. By integrating genotype compatibility into the dating process itself, the earliest possible moment of a potential relationship, we are making the conversation normal, natural, and timely.</p>
+          <p style={{ marginBottom: '24px' }}>This is what GenoMatch is changing. By offering a private genotype exchange after a mutual match, GenoMatch supports informed conversations at a pace that both people choose.</p>
           <p style={{ marginBottom: '48px' }}>The numbers above do not have to define the next generation. But only if we start the conversation sooner.</p>
 
           <SourcesBlock

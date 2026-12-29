@@ -26,8 +26,8 @@ export default function TermsOfService() {
       <p>
         Welcome to GenoMatch. These Terms of Service ("Terms") govern your access to and use of the GenoMatch mobile
         application and website (collectively, the "Service") operated by GenoMatch Ltd (RC No. 9236521) ("GenoMatch",
-        "we", "our", or "us"). GenoMatch is a genotype-aware dating app for adults 18 and over. Members share a
-        self-reported genotype so they can find compatible matches. GenoMatch does not provide medical advice; talk
+        "we", "our", or "us"). GenoMatch is a genotype-aware dating app for adults 18 and over. Members may choose to privately share a
+        self-reported genotype with a specific mutual match. GenoMatch does not provide medical advice; talk
         to a qualified health professional if you have questions about your genotype. Please read these Terms carefully
         before using the Service.
       </p>
@@ -59,7 +59,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>5. Genotype Information</h2>
       <p>
-        GenoMatch allows you to declare your genotype (AA, AS, SS, AC, or SC) for compatibility matching. Genotype
+        GenoMatch allows you to declare your genotype (AA, AS, AC, SS, SC or CC) privately. Genotype is not a public profile field or a pre-match ranking criterion. After matching, each person must explicitly accept sharing before the pair can view educational inheritance estimates. Either can withdraw access at any time; a new sharing request and acceptance are required to restore it. Genotype
         information you provide is declared by you and is not verified by GenoMatch as a medical or laboratory
         result unless we expressly state otherwise in the app. GenoMatch does not provide medical advice, diagnosis,
         or laboratory testing. Talk to a qualified health professional if you have questions about your genotype. You
@@ -88,7 +88,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>8. Matching and Communication</h2>
       <p>
-        GenoMatch may suggest potential matches based on profile information, preferences, and genotype compatibility.
+        GenoMatch may suggest potential matches based on non-genetic profile information and preferences.
         We do not guarantee that you will find a match or that any match will result in a relationship. Messaging
         and other communication features are available between mutual matches subject to our community standards.
         You are solely responsible for your interactions with other users, both on and off the platform.
@@ -97,8 +97,7 @@ export default function TermsOfService() {
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>9. Privacy</h2>
       <p>
         Your use of GenoMatch is also governed by our Privacy Policy, which explains how we collect, use, store, and
-        share your personal data. By using the Service, you consent to our data practices as described in the
-        Privacy Policy. You may review our Privacy Policy at genomatch.app/privacy.
+        share your personal data. The Privacy Policy describes our data practices. Explicit consent is required separately for sensitive genotype processing and pair-specific sharing. You may review our Privacy Policy at genomatch.app/privacy.
       </p>
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>10. Intellectual Property</h2>

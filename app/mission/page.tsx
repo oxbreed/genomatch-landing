@@ -1,6 +1,5 @@
 'use client'
 
-import Image from 'next/image'
 import Link from 'next/link'
 import GenoCrest from '../components/GenoCrest'
 import SiteHeader from '../components/SiteHeader'
@@ -95,10 +94,10 @@ export default function Mission() {
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <p style={{ color: LOGO_GOLD, fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '16px' }}>OUR SOLUTION</p>
           <h2 style={{ color: LOGO_RED, fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: 700, marginBottom: '32px', lineHeight: 1.3 }}>
-            Genetic awareness, built into the foundation of every match
+            Genetic awareness, with choice and privacy
           </h2>
           <p style={{ color: TEXT_SOFT, fontSize: '18px', lineHeight: 1.8, marginBottom: '24px', fontFamily: BODY }}>
-            GenoMatch is a dating application that integrates sickle cell genotype compatibility into its core matching algorithm. Users declare their genotype, AA, AS, SS, or AC, during registration, and every match is scored not just on personality and interests, but on genetic compatibility.
+            GenoMatch is a dating app for adults. Genotype is private when people discover and match. Once two people match, they may choose to share their self-reported genotype with each other through a mutual consent request, and either can withdraw at any time.
           </p>
           <p style={{ color: TEXT_SOFT, fontSize: '18px', lineHeight: 1.8, marginBottom: '24px', fontFamily: BODY }}>
             This is not about restricting who people can love. It is about ensuring they have the information they need before emotions make the conversation harder. GenoMatch normalises genotype awareness as a natural, early part of any intentional relationship.
@@ -119,59 +118,17 @@ export default function Mission() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '24px' }}>
             {[
               { title: 'Informed Love', body: 'We believe every person deserves to enter a relationship with the knowledge that protects their future family. Awareness is not a barrier to love. It is an act of it.' },
-              { title: 'Privacy First', body: 'Genotype is sensitive health data. We encrypt it, protect it, and never sell it. Your health information exists solely to serve your compatibility and nothing else.' },
+              { title: 'Privacy First', body: 'Genotype is sensitive genetic information. It is not a public badge or ranking signal. Sharing requires the consent of both matched people, and either can withdraw.' },
               { title: 'Cultural Respect', body: 'We are built for West Africa and the African diaspora. We understand the cultural weight of relationships and marriage in our communities, and we honour it.' },
-              { title: 'Scientific Integrity', body: 'Our compatibility scoring is grounded in haematology and genetic science. We do not oversimplify or sensationalise. We present the facts clearly and let people make their own choices.' },
+              { title: 'Scientific Integrity', body: 'Our private inheritance estimates distinguish disease and carrier outcomes using self-reported genotypes. We encourage laboratory testing and professional genetic counselling.' },
               { title: 'Intentionality', body: 'GenoMatch is not a casual dating app. It is a platform for people who are serious about building a future. Every feature we build serves that purpose.' },
-              { title: 'Community Impact', body: 'Reducing the incidence of sickle cell disease, starting in Nigeria and reaching communities across West Africa and the diaspora, is not just a feature. It is our mission. Every match made on GenoMatch is a step toward a healthier generation.' },
+              { title: 'Community Impact', body: 'We support sickle cell awareness and respectful conversations across Nigeria, West Africa and the diaspora. Every person deserves access to reliable information without stigma or pressure.' },
             ].map((item, i) => (
               <div key={i} className="gm-card" style={{ background: WHITE, borderRadius: '16px', padding: '32px 24px', borderTop: `3px solid ${LOGO_GOLD}` }}>
                 <h3 style={{ color: LOGO_RED, fontSize: '18px', fontWeight: 700, marginBottom: '12px' }}>{item.title}</h3>
                 <p style={{ color: TEXT_SOFT, fontSize: '15px', lineHeight: 1.7, fontFamily: BODY }}>{item.body}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Founder */}
-      <section style={{ background: HERO_SURFACE, padding: '100px 24px' }}>
-        <div style={{ maxWidth: '720px', margin: '0 auto', textAlign: 'center' }}>
-          <p style={{ color: LOGO_GOLD, fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '32px' }}>THE FOUNDER</p>
-          <Image
-            src="/olusegun-adedoyin-founder.jpg"
-            alt="Olusegun Adedoyin, Founder of GenoMatch"
-            width={480}
-            height={600}
-            sizes="240px"
-            style={{
-              width: '100%',
-              maxWidth: '240px',
-              height: '300px',
-              objectFit: 'cover',
-              objectPosition: 'center top',
-              borderRadius: '20px',
-              border: `1px solid ${LOGO_GOLD}`,
-              boxShadow: '0 12px 32px rgba(200,16,46,0.12)',
-              display: 'block',
-              margin: '0 auto 24px',
-            }}
-          />
-          <h2 style={{ color: LOGO_RED, fontSize: 'clamp(1.4rem, 3vw, 1.8rem)', fontWeight: 700, margin: '0 0 8px' }}>Olusegun Adedoyin</h2>
-          <p style={{ color: METALLIC_STEEL, fontSize: '15px', fontFamily: BODY, margin: '0 0 40px' }}>Founder, GenoMatch Ltd</p>
-          <div style={{ textAlign: 'left' }}>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, marginBottom: '16px', fontFamily: BODY }}>
-              GenoMatch is personal. Olusegun has spent years close to community health work across Lagos, watching how often the right information arrives too late to change anything — a diagnosis after a decision&apos;s already been made, a conversation that should have happened months earlier. That pattern is what GenoMatch exists to interrupt: bringing the genotype conversation to the very start of a relationship, where it can quietly inform the choices couples make, while there&apos;s still time for it to matter.
-            </p>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, marginBottom: '16px', fontFamily: BODY }}>
-              Olusegun builds technology to solve deeply human problems across sub-Saharan Africa and beyond. He also runs a Brand &amp; Business Strategy Studio, helping founders and businesses through sharp positioning, strategic clarity, and communication that converts. His background spans education, communication, and international relations, and his interest in community health goes back to his school years, when he led the Health and Life Planning Club, an Action Health Incorporated initiative running across local government areas in Lagos.
-            </p>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, fontFamily: BODY }}>
-              GenoMatch brings these threads together — care, technology, and a belief that better information leads to healthier families.
-            </p>
-          </div>
-          <div style={{ marginTop: '40px' }}>
-            <a href="mailto:hello@genomatch.app" className="gm-link" style={{ color: LOGO_GOLD, fontSize: '16px', fontFamily: BODY, textDecoration: 'none', borderBottom: `1px solid ${LOGO_GOLD}`, paddingBottom: '4px' }}>hello@genomatch.app</a>
           </div>
         </div>
       </section>

@@ -9,12 +9,12 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What is GenoMatch?',
     answer:
-      'GenoMatch is a genotype-aware dating app built for West Africa and the African diaspora. It matches singles based on sickle cell genotype compatibility (AA, AS, SS, AC) alongside personality and interests, helping couples make informed decisions about their future family health.',
+      'GenoMatch is a genotype-aware dating app for adults, built with West Africa and the African diaspora in mind. Meet, match and chat, then choose together whether to share self-reported genotype information privately.',
   },
   {
-    question: 'How does genotype matching work?',
+    question: 'How does private genotype sharing work?',
     answer:
-      'You declare your genotype during registration. GenoMatch calculates a compatibility score based on the genetic risk for each pairing. For example, when both partners are AS carriers, each pregnancy carries a 25% chance of an SS child — so GenoMatch surfaces that information before feelings run deep.',
+      'Enter your self-reported genotype during registration. After a mutual match, either person can request sharing. Both must agree before either can view the educational inheritance report, and either can withdraw access at any time. Genotype is never displayed on public profiles or used for pre-match scores.',
   },
   {
     question: 'Is GenoMatch available in Nigeria?',
@@ -24,17 +24,17 @@ export const FAQ_ITEMS: FaqItem[] = [
   {
     question: 'What genotypes does GenoMatch support?',
     answer:
-      'GenoMatch supports AA (double healthy), AS (sickle cell carrier), SS (sickle cell disease), and AC (haemoglobin C carrier). The app calculates compatibility scores between genotype combinations and shows the sickle cell risk level for each pairing.',
+      'GenoMatch supports self-reported AA, AS, AC, SS, SC and CC haemoglobin genotypes. Private reports explain possible inheritance outcomes for disease and carrier traits. They are educational estimates, not a diagnosis or medical advice.',
   },
   {
     question: 'Is my genotype data safe?',
     answer:
-      'Your genotype is treated as sensitive health data, encrypted, not sold to third parties, and used only for compatibility matching within the app. See our Privacy Policy for how we handle health data under Nigeria\'s NDPA 2023.',
+      'Your genotype is sensitive genetic information. It is not visible in Discover and is shared only with a specific mutual match after both people agree. Either can withdraw. See our Privacy Policy for details.',
   },
   {
     question: 'What makes GenoMatch different from other dating apps?',
     answer:
-      'GenoMatch incorporates sickle cell genotype compatibility into its matching algorithm — a layer that is especially important in West Africa, where sickle cell disease affects millions of families. Mainstream dating apps optimise for attraction; GenoMatch helps you start the health conversation early.',
+      'GenoMatch gives adults a private way to discuss genotype after matching, without ranking people by genetic information. It helps people make informed choices while keeping consent, respect and personal agency central.',
   },
 ]
 

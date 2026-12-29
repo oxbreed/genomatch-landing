@@ -92,7 +92,7 @@ export default function Article2() {
           <p style={{ marginBottom: '24px' }}>This is not a conversation to have after the wedding. It is a conversation to have before you fall in love.</p>
 
           <h2 style={{ color: LOGO_RED, fontSize: '1.6rem', fontWeight: 700, margin: '48px 0 16px', fontFamily: 'Georgia, serif' }}>Why GenoMatch exists</h2>
-          <p style={{ marginBottom: '24px' }}>GenoMatch was built precisely for this moment, before the feelings run deep, before the families are introduced, before the conversation becomes painful. On GenoMatch, your genotype is part of your profile from day one. Compatibility is calculated before the first message is sent.</p>
+          <p style={{ marginBottom: '24px' }}>GenoMatch was built precisely for this moment, before the feelings run deep, before the families are introduced, before the conversation becomes painful. On GenoMatch, genotype is private during discovery. After matching, both people may agree to share and view educational inheritance estimates.</p>
           <p style={{ marginBottom: '48px' }}>This does not mean AS cannot match with AS on GenoMatch. It means both people know exactly where they stand before they invest their hearts. The choice remains theirs. The information is simply available when it matters most.</p>
 
           <SourcesBlock
@@ -101,7 +101,7 @@ export default function Article2() {
           />
 
           <div style={{ background: HERO_SURFACE, borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '48px' }}>
-            <h3 style={{ color: LOGO_RED, fontSize: '1.4rem', fontWeight: 700, marginBottom: '12px' }}>Know your compatibility from day one</h3>
+            <h3 style={{ color: LOGO_RED, fontSize: '1.4rem', fontWeight: 700, marginBottom: '12px' }}>Start a conversation, when you both choose</h3>
             <p style={{ color: METALLIC_STEEL, marginBottom: '24px', fontFamily: BODY }}>Join the GenoMatch waitlist and be first to experience intentional, informed dating.</p>
             <Link href="/#waitlist" className="gm-btn" style={{ background: LOGO_GOLD, color: LOGO_RED_DEEP, padding: '14px 32px', borderRadius: '99px', fontWeight: 700, textDecoration: 'none', fontSize: '16px', fontFamily: BODY }}>Join the Waitlist</Link>
           </div>
