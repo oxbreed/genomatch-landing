@@ -999,7 +999,7 @@ function QuoteBlock() {
   );
 }
 
-export default function Home() {
+export default function Home({ newsStrip }: { newsStrip?: ReactNode }) {
   const [menuOpen, setMenuOpen] = useState(false);
 
   const navLinks = [
@@ -1188,6 +1188,8 @@ export default function Home() {
 
           <DiamondRule className="relative mx-auto mt-8 max-w-md" />
         </section>
+
+        {newsStrip}
 
         <section className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16" style={{ background: statsAmbient }}>
           <div
