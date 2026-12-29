@@ -1,6 +1,5 @@
 'use client'
 
-import Image from 'next/image'
 import Link from 'next/link'
 import GenoCrest from '../components/GenoCrest'
 import SiteHeader from '../components/SiteHeader'
@@ -130,48 +129,6 @@ export default function Mission() {
                 <p style={{ color: TEXT_SOFT, fontSize: '15px', lineHeight: 1.7, fontFamily: BODY }}>{item.body}</p>
               </div>
             ))}
-          </div>
-        </div>
-      </section>
-
-      {/* Founder */}
-      <section style={{ background: HERO_SURFACE, padding: '100px 24px' }}>
-        <div style={{ maxWidth: '720px', margin: '0 auto', textAlign: 'center' }}>
-          <p style={{ color: LOGO_GOLD, fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '32px' }}>THE FOUNDER</p>
-          <Image
-            src="/olusegun-adedoyin-founder.jpg"
-            alt="Olusegun Adedoyin, Founder of GenoMatch"
-            width={480}
-            height={600}
-            sizes="240px"
-            style={{
-              width: '100%',
-              maxWidth: '240px',
-              height: '300px',
-              objectFit: 'cover',
-              objectPosition: 'center top',
-              borderRadius: '20px',
-              border: `1px solid ${LOGO_GOLD}`,
-              boxShadow: '0 12px 32px rgba(200,16,46,0.12)',
-              display: 'block',
-              margin: '0 auto 24px',
-            }}
-          />
-          <h2 style={{ color: LOGO_RED, fontSize: 'clamp(1.4rem, 3vw, 1.8rem)', fontWeight: 700, margin: '0 0 8px' }}>Olusegun Adedoyin</h2>
-          <p style={{ color: METALLIC_STEEL, fontSize: '15px', fontFamily: BODY, margin: '0 0 40px' }}>Founder, GenoMatch Ltd</p>
-          <div style={{ textAlign: 'left' }}>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, marginBottom: '16px', fontFamily: BODY }}>
-              GenoMatch is personal. Olusegun has spent years close to community health work across Lagos, watching how often the right information arrives too late to change anything — a diagnosis after a decision&apos;s already been made, a conversation that should have happened months earlier. That pattern is what GenoMatch exists to interrupt: bringing the genotype conversation to the very start of a relationship, where it can quietly inform the choices couples make, while there&apos;s still time for it to matter.
-            </p>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, marginBottom: '16px', fontFamily: BODY }}>
-              Olusegun builds technology to solve deeply human problems across sub-Saharan Africa and beyond. He also runs a Brand &amp; Business Strategy Studio, helping founders and businesses through sharp positioning, strategic clarity, and communication that converts. His background spans education, communication, and international relations, and his interest in community health goes back to his school years, when he led the Health and Life Planning Club, an Action Health Incorporated initiative running across local government areas in Lagos.
-            </p>
-            <p style={{ color: METALLIC_STEEL, fontSize: '17px', lineHeight: 1.8, fontFamily: BODY }}>
-              GenoMatch brings these threads together — care, technology, and a belief that better information leads to healthier families.
-            </p>
-          </div>
-          <div style={{ marginTop: '40px' }}>
-            <a href="mailto:hello@genomatch.app" className="gm-link" style={{ color: LOGO_GOLD, fontSize: '16px', fontFamily: BODY, textDecoration: 'none', borderBottom: `1px solid ${LOGO_GOLD}`, paddingBottom: '4px' }}>hello@genomatch.app</a>
           </div>
         </div>
       </section>
