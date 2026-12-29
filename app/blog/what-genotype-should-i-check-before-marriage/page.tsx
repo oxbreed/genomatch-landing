@@ -92,7 +92,7 @@ export default function Article1() {
 
           <h2 style={{ color: LOGO_RED, fontSize: '1.6rem', fontWeight: 700, margin: '48px 0 16px', fontFamily: 'Georgia, serif' }}>When should you check?</h2>
           <p style={{ marginBottom: '24px' }}>The honest answer: before you fall in love. Not after the introduction. Not after the proposal. Before emotions make the conversation harder than it needs to be.</p>
-          <p style={{ marginBottom: '24px' }}>This is exactly why GenoMatch exists. We built a dating platform where genotype compatibility is part of the matching process from day one, so the conversation happens naturally, early, and without drama.</p>
+          <p style={{ marginBottom: '24px' }}>This is exactly why GenoMatch exists. We built a dating platform where two people can choose to discuss genotype privately after matching. Both must agree to share, and either can withdraw access.</p>
           <p style={{ marginBottom: '24px' }}>If you are already in a relationship and have not checked, do it now. A simple blood test at any hospital or laboratory in Nigeria will give you your result within days.</p>
 
           <h2 style={{ color: LOGO_RED, fontSize: '1.6rem', fontWeight: 700, margin: '48px 0 16px', fontFamily: 'Georgia, serif' }}>The bottom line</h2>

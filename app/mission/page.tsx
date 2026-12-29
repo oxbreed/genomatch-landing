@@ -94,10 +94,10 @@ export default function Mission() {
         <div style={{ maxWidth: '800px', margin: '0 auto' }}>
           <p style={{ color: LOGO_GOLD, fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '16px' }}>OUR SOLUTION</p>
           <h2 style={{ color: LOGO_RED, fontSize: 'clamp(1.8rem, 4vw, 2.8rem)', fontWeight: 700, marginBottom: '32px', lineHeight: 1.3 }}>
-            Genetic awareness, built into the foundation of every match
+            Genetic awareness, with choice and privacy
           </h2>
           <p style={{ color: TEXT_SOFT, fontSize: '18px', lineHeight: 1.8, marginBottom: '24px', fontFamily: BODY }}>
-            GenoMatch is a dating application that integrates sickle cell genotype compatibility into its core matching algorithm. Users declare their genotype, AA, AS, SS, or AC, during registration, and every match is scored not just on personality and interests, but on genetic compatibility.
+            GenoMatch is a dating app for adults. Genotype is private when people discover and match. Once two people match, they may choose to share their self-reported genotype with each other through a mutual consent request, and either can withdraw at any time.
           </p>
           <p style={{ color: TEXT_SOFT, fontSize: '18px', lineHeight: 1.8, marginBottom: '24px', fontFamily: BODY }}>
             This is not about restricting who people can love. It is about ensuring they have the information they need before emotions make the conversation harder. GenoMatch normalises genotype awareness as a natural, early part of any intentional relationship.
@@ -118,11 +118,11 @@ export default function Mission() {
           <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(250px, 1fr))', gap: '24px' }}>
             {[
               { title: 'Informed Love', body: 'We believe every person deserves to enter a relationship with the knowledge that protects their future family. Awareness is not a barrier to love. It is an act of it.' },
-              { title: 'Privacy First', body: 'Genotype is sensitive health data. We encrypt it, protect it, and never sell it. Your health information exists solely to serve your compatibility and nothing else.' },
+              { title: 'Privacy First', body: 'Genotype is sensitive genetic information. It is not a public badge or ranking signal. Sharing requires the consent of both matched people, and either can withdraw.' },
               { title: 'Cultural Respect', body: 'We are built for West Africa and the African diaspora. We understand the cultural weight of relationships and marriage in our communities, and we honour it.' },
-              { title: 'Scientific Integrity', body: 'Our compatibility scoring is grounded in haematology and genetic science. We do not oversimplify or sensationalise. We present the facts clearly and let people make their own choices.' },
+              { title: 'Scientific Integrity', body: 'Our private inheritance estimates distinguish disease and carrier outcomes using self-reported genotypes. We encourage laboratory testing and professional genetic counselling.' },
               { title: 'Intentionality', body: 'GenoMatch is not a casual dating app. It is a platform for people who are serious about building a future. Every feature we build serves that purpose.' },
-              { title: 'Community Impact', body: 'Reducing the incidence of sickle cell disease, starting in Nigeria and reaching communities across West Africa and the diaspora, is not just a feature. It is our mission. Every match made on GenoMatch is a step toward a healthier generation.' },
+              { title: 'Community Impact', body: 'We support sickle cell awareness and respectful conversations across Nigeria, West Africa and the diaspora. Every person deserves access to reliable information without stigma or pressure.' },
             ].map((item, i) => (
               <div key={i} className="gm-card" style={{ background: WHITE, borderRadius: '16px', padding: '32px 24px', borderTop: `3px solid ${LOGO_GOLD}` }}>
                 <h3 style={{ color: LOGO_RED, fontSize: '18px', fontWeight: 700, marginBottom: '12px' }}>{item.title}</h3>

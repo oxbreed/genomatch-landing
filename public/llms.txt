@@ -1,10 +1,11 @@
 # GenoMatch
 
-> The world's first genotype-aware dating app for West Africa and the African diaspora.
+> Genotype-aware dating for adults in West Africa and the African diaspora.
 
-GenoMatch helps singles match on sickle cell genotype compatibility (AA, AS, SS, AC)
-alongside personality and interests, so couples can make informed decisions about
-relationships and family planning.
+GenoMatch helps people meet, match and chat. Genotype is private during discovery.
+After a mutual match, both people may choose to share self-reported information
+and view educational inheritance estimates. Either can withdraw access at any time.
+The estimates are not medical advice or a substitute for testing and counselling.
 
 ## Site
 

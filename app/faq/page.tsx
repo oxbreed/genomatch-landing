@@ -10,7 +10,7 @@ import { LOGO_RED, LOGO_RED_DEEP, CREAM, LOGO_GOLD, METALLIC_STEEL, WHITE, TEXT_
 export const metadata = buildMetadata({
   title: 'Frequently Asked Questions',
   description:
-    'Answers about GenoMatch genotype matching, availability in Nigeria, supported genotypes (AA, AS, SS, AC), data privacy, and what makes genotype-aware dating different.',
+    'Answers about GenoMatch private genotype sharing, availability in Nigeria, supported genotypes (AA, AS, AC, SS, SC, CC), data privacy, and what makes genotype-aware dating different.',
   path: '/faq',
 })
 
