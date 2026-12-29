@@ -15,7 +15,7 @@ export const SITE_LOCALE = 'en_NG' as const
 export const SITE_ALTERNATE_LOCALES = ['en_GB', 'en_US'] as const
 
 export const DEFAULT_OG_IMAGE = {
-  url: `${SITE_URL}/genomatch-og.png`,
+  url: `${SITE_URL}/genomatch-og-v2.png`,
   width: 1200,
   height: 630,
   alt: 'GenoMatch: Find love first. Share your genotype only when you both agree.',

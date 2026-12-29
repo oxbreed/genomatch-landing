@@ -1195,7 +1195,7 @@ export default function Home() {
               className="rise rise-3 mx-auto mt-6 max-w-2xl text-lg font-light leading-relaxed sm:text-xl"
               style={{ color: TEXT_SOFT }}
             >
-              Our upcoming app is designed for meaningful connections, with private genotype sharing only after mutual consent.
+              Privacy-first, genotype-aware dating. Your genotype stays private until you both consent.
             </p>
 
             <div className="rise rise-3 mt-8 flex flex-wrap items-center justify-center gap-4">
@@ -1501,7 +1501,7 @@ export default function Home() {
                   aria-hidden
                 />
                 <Image
-                  src="/genomatch-og.png"
+                  src="/genomatch-og-v2.png"
                   alt="GenoMatch red and gold brand mark"
                   width={1200}
                   height={630}

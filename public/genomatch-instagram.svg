@@ -83,7 +83,8 @@
     font-weight="400"
     letter-spacing="0.4"
   >
-    Connecting Hearts. Aligning Genes.
+    <tspan x="540" y="728">Find love first.</tspan>
+    <tspan x="540" y="774">Share your genotype only when you both agree.</tspan>
   </text>
 
   <!-- Gold border -->
