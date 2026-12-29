@@ -48,7 +48,7 @@ export default async function ScdNewsFeed({
       <div style={{ marginBottom: '32px', textAlign: compact ? 'left' : 'center' }}>
         <p
           style={{
-            color: LOGO_GOLD,
+            color: '#806019',
             fontSize: '11px',
             letterSpacing: '3px',
             fontFamily: BODY,
@@ -113,7 +113,7 @@ export default async function ScdNewsFeed({
               target="_blank"
               rel="noopener noreferrer"
               className="gm-link"
-              style={{ color: LOGO_GOLD }}
+              style={{ color: '#806019' }}
             >
               WHO sickle cell updates
             </a>
@@ -188,7 +188,7 @@ export default async function ScdNewsFeed({
                 </h3>
                 <span
                   style={{
-                    color: LOGO_GOLD,
+                    color: '#806019',
                     fontSize: '14px',
                     fontFamily: BODY,
                     fontWeight: 700,
@@ -224,7 +224,7 @@ export default async function ScdNewsFeed({
             href="/blog/news"
             className="gm-link"
             style={{
-              color: LOGO_GOLD,
+              color: '#806019',
               fontFamily: BODY,
               fontWeight: 700,
               fontSize: '15px',

@@ -63,7 +63,7 @@ export default function SourcesBlock({
               target="_blank"
               rel="noopener noreferrer"
               className="gm-link"
-              style={{ color: LOGO_GOLD, textDecoration: 'none' }}
+              style={{ color: '#806019', textDecoration: 'none' }}
             >
               {source.label}
             </a>

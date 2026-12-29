@@ -33,12 +33,12 @@ export default function Article2() {
       />
       <SiteHeader />
 
-      <article style={{ maxWidth: '720px', margin: '0 auto', padding: '80px 24px' }}>
+      <article style={{ maxWidth: '720px', margin: '0 auto', padding: 'clamp(36px, 5vw, 56px) 24px' }}>
         <nav aria-label="Breadcrumb" style={{ marginBottom: '40px' }}>
           <ol style={{ display: 'flex', flexWrap: 'wrap', gap: '8px', listStyle: 'none', padding: 0, margin: 0, fontFamily: BODY, fontSize: '14px' }}>
-            <li><Link href="/" className="gm-link" style={{ color: LOGO_GOLD, textDecoration: 'none' }}>Home</Link></li>
+            <li><Link href="/" className="gm-link" style={{ color: '#806019', textDecoration: 'none' }}>Home</Link></li>
             <li aria-hidden style={{ color: TEXT_SOFT }}>/</li>
-            <li><Link href="/blog" className="gm-link" style={{ color: LOGO_GOLD, textDecoration: 'none' }}>Blog</Link></li>
+            <li><Link href="/blog" className="gm-link" style={{ color: '#806019', textDecoration: 'none' }}>Blog</Link></li>
             <li aria-hidden style={{ color: TEXT_SOFT }}>/</li>
             <li style={{ color: TEXT_SOFT }} aria-current="page">Can AS marry AS?</li>
           </ol>
@@ -52,7 +52,7 @@ export default function Article2() {
         </p>
 
         <div style={{ color: '#C8102E', fontSize: '18px', lineHeight: 1.9, fontFamily: BODY }}>
-          <p style={{ marginBottom: '24px' }}>It is one of the most searched questions in Nigeria. Every day, thousands of people type it into Google, WhatsApp their friends about it, or ask their doctors quietly after a blood test result comes back AS.</p>
+          <p style={{ marginBottom: '24px' }}>It is a common question in Nigeria. Every day, thousands of people type it into Google, WhatsApp their friends about it, or ask their doctors quietly after a blood test result comes back AS.</p>
           <p style={{ marginBottom: '24px' }}>"Can AS marry AS?"</p>
           <p style={{ marginBottom: '24px' }}>The answer is not simple. And anyone who gives you a one-word response, yes or no, is not giving you the full picture.</p>
 
@@ -89,11 +89,11 @@ export default function Article2() {
             <li style={{ marginBottom: '12px' }}>Whether they would consider genetic counselling or prenatal testing</li>
             <li style={{ marginBottom: '12px' }}>Their personal, religious, and ethical positions on these options</li>
           </ul>
-          <p style={{ marginBottom: '24px' }}>This is not a conversation to have after the wedding. It is a conversation to have before you fall in love.</p>
+          <p style={{ marginBottom: '24px' }}>Talk about genotype when both people feel ready. Qualified genetic counselling can help with family planning.</p>
 
           <h2 style={{ color: LOGO_RED, fontSize: '1.6rem', fontWeight: 700, margin: '48px 0 16px', fontFamily: 'Georgia, serif' }}>Why GenoMatch exists</h2>
           <p style={{ marginBottom: '24px' }}>GenoMatch was built precisely for this moment, before the feelings run deep, before the families are introduced, before the conversation becomes painful. On GenoMatch, genotype is private during discovery. After matching, both people may agree to share and view educational inheritance estimates.</p>
-          <p style={{ marginBottom: '48px' }}>This does not mean AS cannot match with AS on GenoMatch. It means both people know exactly where they stand before they invest their hearts. The choice remains theirs. The information is simply available when it matters most.</p>
+          <p style={{ marginBottom: '48px' }}>People with any genotype can make their own relationship choices. Educational estimates help guide discussions and are not a substitute for testing or counselling.</p>
 
           <SourcesBlock
             sourceIds={SOURCE_SETS.asMarriageArticle}
@@ -103,13 +103,13 @@ export default function Article2() {
           <div style={{ background: HERO_SURFACE, borderRadius: '16px', padding: '40px', textAlign: 'center', marginTop: '48px' }}>
             <h3 style={{ color: LOGO_RED, fontSize: '1.4rem', fontWeight: 700, marginBottom: '12px' }}>Start a conversation, when you both choose</h3>
             <p style={{ color: METALLIC_STEEL, marginBottom: '24px', fontFamily: BODY }}>Join the GenoMatch waitlist and be first to experience intentional, informed dating.</p>
-            <Link href="/#waitlist" className="gm-btn" style={{ background: LOGO_GOLD, color: LOGO_RED_DEEP, padding: '14px 32px', borderRadius: '99px', fontWeight: 700, textDecoration: 'none', fontSize: '16px', fontFamily: BODY }}>Join the Waitlist</Link>
+            <Link href="/#waitlist" className="gm-btn" style={{ background: LOGO_GOLD, color: '#2A1718', padding: '14px 32px', borderRadius: '99px', fontWeight: 700, textDecoration: 'none', fontSize: '16px', fontFamily: BODY }}>Join the Waitlist</Link>
           </div>
         </div>
       </article>
 
       <footer style={{ background: WHITE, padding: '40px 24px', textAlign: 'center', borderTop: '1px solid rgba(200,16,46,0.1)' }}>
-        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
+        <p style={{ color: '#806019', fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
         <p style={{ color: TEXT_SOFT, fontSize: '12px', fontFamily: BODY }}>© {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria</p>
       </footer>
     </div>

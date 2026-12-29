@@ -21,7 +21,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'what-genotype-should-i-check-before-marriage',
     title: 'What Genotype Should I Check Before Marriage in Nigeria?',
     description:
-      'Before you say yes, there is one conversation that could change everything. Here is what every Nigerian needs to know about genotype compatibility before marriage.',
+      'Genotype testing can help people make informed family planning choices. Here is what every Nigerian needs to know about genotype compatibility before marriage.',
     datePublished: '2026-06-01',
     dateModified: '2026-06-01',
     displayDate: 'June 2026',
@@ -40,7 +40,7 @@ export const BLOG_POSTS: BlogPost[] = [
     slug: 'can-as-marry-as',
     title: 'Can AS Marry AS? The Truth About Sickle Cell Risk',
     description:
-      'It is one of the most searched questions in Nigeria. The answer is more nuanced than a simple yes or no, and understanding it could protect your future family.',
+      'It is a common question in Nigeria. The answer is more nuanced than a simple yes or no, and understanding it could protect your future family.',
     datePublished: '2026-06-01',
     dateModified: '2026-06-01',
     displayDate: 'June 2026',
@@ -57,7 +57,7 @@ export const BLOG_POSTS: BlogPost[] = [
   },
   {
     slug: 'sickle-cell-disease-nigeria-facts',
-    title: 'Sickle Cell Disease in Nigeria: The Numbers That Should Shock You',
+    title: 'Sickle Cell Disease in Nigeria: Understanding the Facts',
     description:
       'Nigeria has the highest burden of sickle cell disease in the world. These are the facts every Nigerian needs to know, and what we can do about it.',
     datePublished: '2026-06-01',

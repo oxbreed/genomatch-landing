@@ -32,6 +32,18 @@ export const FAQ_ITEMS: FaqItem[] = [
       'Your genotype is sensitive genetic information. The planned public release is designed to keep it out of Discover and share it only with a specific mutual match after both people agree. Either can withdraw. Updated privacy terms will be provided at launch.',
   },
   {
+    question: 'Who can use GenoMatch?',
+    answer: 'GenoMatch is intended for people aged 18 and over. The public app is coming soon; join the waitlist for launch updates.',
+  },
+  {
+    question: 'Can I decline or withdraw genotype sharing?',
+    answer: 'Yes. In the planned release either matched person can decline a request or withdraw permission. Withdrawal stops future access in the app, but cannot erase information someone independently saved or recorded.',
+  },
+  {
+    question: 'Does GenoMatch verify my genotype or offer medical advice?',
+    answer: 'Genotype information is self-reported unless explicitly verified. Any inheritance estimates are educational, not a medical diagnosis. Consider laboratory testing and professional genetic counselling for individual advice.',
+  },
+  {
     question: 'What makes GenoMatch different from other dating apps?',
     answer:
       'GenoMatch is designed to give adults a private way to discuss genotype after matching, without ranking people by genetic information. It helps people make informed choices while keeping consent, respect and personal agency central.',

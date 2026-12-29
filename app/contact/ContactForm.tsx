@@ -58,7 +58,7 @@ export default function ContactForm() {
       <div style={{ background: WHITE, borderRadius: '16px', padding: '48px', border: '1px solid rgba(212,175,55,0.3)' }}>
         <div style={{ fontSize: '48px', marginBottom: '16px' }}>✓</div>
         <h2 style={{ color: LOGO_RED, fontSize: '22px', fontWeight: 700, marginBottom: '12px' }}>Thank you for getting in touch</h2>
-        <p style={{ color: TEXT_SOFT, fontSize: '16px', fontFamily: BODY }}>We will reply within 48 hours.</p>
+        <p style={{ color: TEXT_SOFT, fontSize: '16px', fontFamily: BODY }}>We aim to reply promptly.</p>
       </div>
     )
   }
@@ -70,7 +70,7 @@ export default function ContactForm() {
         <input
           id="contact-name"
           type="text"
-          name="name"
+          name="name" required aria-required="true"
           autoComplete="name"
           value={name}
           onChange={e => setName(e.target.value)}
@@ -84,7 +84,7 @@ export default function ContactForm() {
         <input
           id="contact-email"
           type="email"
-          name="email"
+          name="email" required aria-required="true"
           autoComplete="email"
           value={email}
           onChange={e => setEmail(e.target.value)}
@@ -97,7 +97,7 @@ export default function ContactForm() {
         <label htmlFor="contact-message" style={{ color: LOGO_RED, fontSize: '14px', fontWeight: 700, fontFamily: BODY, display: 'block', marginBottom: '8px' }}>Message</label>
         <textarea
           id="contact-message"
-          name="message"
+          name="message" required aria-required="true"
           value={message}
           onChange={e => setMessage(e.target.value)}
           placeholder="How can we help?"
@@ -106,6 +106,7 @@ export default function ContactForm() {
           style={{ width: '100%', padding: '14px', border: '1px solid #D4D8E0', borderRadius: '8px', fontSize: '16px', fontFamily: BODY, outline: 'none', resize: 'vertical', boxSizing: 'border-box' }}
         />
       </div>
+      <p style={{ color: TEXT_SOFT, fontSize: 13, textAlign: "left", marginBottom: 16 }}>Please do not include genotype results, medical records or sensitive personal data. <a href="/privacy" style={{ color: "#806019", textDecoration: "underline" }}>Privacy Policy</a>.</p>
       {error ? (
         <p style={{ color: '#C0392B', fontSize: '14px', fontFamily: BODY, marginBottom: '16px', textAlign: 'left' }} role="alert">
           {error}
@@ -115,7 +116,7 @@ export default function ContactForm() {
         type="submit"
         disabled={loading}
         className="gm-btn"
-        style={{ width: '100%', background: LOGO_GOLD, color: LOGO_RED_DEEP, padding: '16px', borderRadius: '8px', fontWeight: 700, fontSize: '16px', border: 'none', cursor: loading ? 'not-allowed' : 'pointer', opacity: loading ? 0.7 : 1, fontFamily: BODY }}
+        style={{ width: '100%', background: LOGO_GOLD, color: '#2A1718', padding: '16px', borderRadius: '8px', fontWeight: 700, fontSize: '16px', border: 'none', cursor: loading ? 'not-allowed' : 'pointer', opacity: loading ? 0.7 : 1, fontFamily: BODY }}
       >
         {loading ? 'Sending...' : 'Send Message'}
       </button>

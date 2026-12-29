@@ -124,31 +124,7 @@ function PageStyles() {
         .faq-icon { transition: none; }
         .mobile-menu { animation: none; }
       }
-      .gold-accent {
-        color: ${LOGO_GOLD_DEEP};
-        background: linear-gradient(
-          135deg,
-          ${LOGO_GOLD_BRIGHT} 0%,
-          ${LOGO_GOLD} 28%,
-          ${LOGO_GOLD} 52%,
-          ${LOGO_GOLD_DEEP} 78%,
-          ${LOGO_GOLD} 100%
-        );
-        background-size: 180% 180%;
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-        filter: drop-shadow(0 1px 0 rgba(255,255,255,0.35));
-        animation: goldSheen 10s ease-in-out infinite;
-      }
-      @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-        .gold-accent {
-          color: ${LOGO_GOLD_DEEP};
-          -webkit-text-fill-color: ${LOGO_GOLD_DEEP};
-          background: none;
-          filter: none;
-        }
-      }
+      .gold-accent { color: #806019; -webkit-text-fill-color: #806019; }
       .headline-gloss {
         color: ${LOGO_RED};
         background: linear-gradient(
@@ -427,20 +403,7 @@ function PageStyles() {
           0 20px 52px rgba(163,12,36,0.08),
           0 0 0 1px rgba(212,175,55,0.14);
       }
-      .stat-number {
-        color: ${LOGO_GOLD_DEEP};
-        background: ${goldFoil};
-        -webkit-background-clip: text;
-        background-clip: text;
-        -webkit-text-fill-color: transparent;
-      }
-      @supports not ((-webkit-background-clip: text) or (background-clip: text)) {
-        .stat-number {
-          color: ${LOGO_GOLD_DEEP};
-          -webkit-text-fill-color: ${LOGO_GOLD_DEEP};
-          background: none;
-        }
-      }
+      .stat-number { color: #806019; -webkit-text-fill-color: #806019; }
       .eyebrow-pill {
         border: 1px solid rgba(212,175,55,0.26);
         color: ${LOGO_RED};
@@ -901,6 +864,10 @@ function WaitlistForm({ inputId }: { inputId: string }) {
           id={inputId}
           type="email"
           name="email"
+          required
+          aria-required="true"
+          aria-invalid={!!error}
+          aria-describedby={error ? inputId + "-error" : undefined}
           autoComplete="email"
           placeholder="Enter your email address"
           value={email}
@@ -916,13 +883,13 @@ function WaitlistForm({ inputId }: { inputId: string }) {
           disabled={loading}
           aria-busy={loading}
           className="btn-premium min-h-12 w-full shrink-0 rounded-xl px-6 text-sm font-semibold active:scale-[0.99] sm:w-auto"
-          style={{ ...bodyStyle, color: LOGO_RED }}
+          style={{ ...bodyStyle, color: "#2A1718" }}
         >
           {loading ? "Joining…" : "Join the Waitlist"}
         </button>
       </form>
       {error ? (
-        <p className="mt-2 text-sm" style={{ color: "#9E5A5A" }} role="alert" aria-live="polite">
+        <p id={inputId + "-error"} className="mt-2 text-sm" style={{ color: "#9E5A5A" }} role="alert" aria-live="polite">
           {error}
         </p>
       ) : null}
@@ -1049,9 +1016,9 @@ export default function Home() {
   const homepageSources = getSources(SOURCE_SETS.homepageStats);
 
   const stats = [
-    { stat: SCD_STATS.asCoupleSsRisk, label: "Chance of an SS child when both parents are AS carriers" },
-    { stat: `${SCD_STATS.globalBirthsPerYear}+`, label: "Babies born with sickle cell disease worldwide each year" },
-    { stat: `${SCD_STATS.nigeriaBirthsPerYear}+`, label: "Of those births occur in Nigeria each year" },
+    { stat: SCD_STATS.asCoupleSsRisk, label: "Chance per pregnancy of HbSS when both parents carry HbAS" },
+    { stat: `${SCD_STATS.globalBirthsPerYear}+`, label: "Estimated babies born with sickle cell disease globally in 2021" },
+    { stat: `${SCD_STATS.nigeriaBirthsPerYear}+`, label: "Historical annual estimate for Nigeria (WHO 2006)" },
   ];
 
   const steps = [
@@ -1086,12 +1053,12 @@ export default function Home() {
                 {label}
               </a>
             ))}
-            <a href="#waitlist" className="btn-premium rounded-full px-5 py-2.5 text-sm font-semibold" style={{ color: LOGO_RED }}>
+            <a href="#waitlist" className="btn-premium rounded-full px-5 py-2.5 text-sm font-semibold" style={{ color: "#2A1718" }}>
               Join Waitlist
             </a>
           </div>
           <div className="flex shrink-0 items-center gap-2 lg:hidden">
-            <a href="#waitlist" className="btn-premium whitespace-nowrap rounded-full px-3.5 py-2 text-xs font-semibold" style={{ color: LOGO_RED }}>
+            <a href="#waitlist" className="btn-premium whitespace-nowrap rounded-full px-3.5 py-2 text-xs font-semibold" style={{ color: "#2A1718" }}>
               Join Waitlist
             </a>
             <button
@@ -1141,7 +1108,7 @@ export default function Home() {
 
       <main id="main-content">
         <section
-          className="relative flex min-h-[88vh] w-full flex-col justify-center overflow-hidden px-6 pb-16 pt-12 lg:px-8 lg:pb-24 lg:pt-20"
+          className="relative flex min-h-0 w-full flex-col justify-center overflow-hidden px-5 py-10 sm:px-6 lg:px-8 lg:py-16"
           style={{ backgroundColor: CREAM }}
         >
           <AmbientBackdrop />
@@ -1163,28 +1130,17 @@ export default function Home() {
             aria-hidden
           />
 
-          <div className="relative mx-auto w-full max-w-4xl text-center">
-            <div className="rise mb-7 flex justify-center">
-              <div className="relative">
-                <div
-                  className="absolute inset-0 -m-8 rounded-full"
-                  style={{
-                    background: `radial-gradient(circle, rgba(212,175,55,0.22) 0%, rgba(200,16,46,0.08) 42%, transparent 70%)`,
-                  }}
-                  aria-hidden
-                />
-                <BrandMark size={92} priority className="relative gm-brand-glow" />
-              </div>
-            </div>
-            <p className="rise rise-1 eyebrow-pill mb-6 inline-block rounded-full px-5 py-2 text-[0.6875rem] font-medium uppercase">
-              Coming soon · Privacy-first, genotype-aware dating
+          <div className="relative mx-auto grid w-full max-w-6xl items-center gap-8 lg:grid-cols-[1.05fr_0.95fr] lg:gap-12">
+            <div className="min-w-0 text-center lg:text-left">
+            <p className="rise rise-1 eyebrow-pill mb-4 inline-block rounded-full px-5 py-2 text-[0.6875rem] font-medium uppercase">
+              Privacy-first, genotype-aware dating
             </p>
             <h1
               className="rise rise-2 font-bold leading-[1.04]"
               style={{
                 ...displayStyle,
                 fontWeight: 700,
-                fontSize: "clamp(2.25rem, 5vw, 3.8rem)",
+                fontSize: "clamp(2.125rem, 4.5vw, 3.6rem)",
               }}
             >
               <span className="headline-gloss">Find love first. </span>
@@ -1192,13 +1148,13 @@ export default function Home() {
               <span className="headline-gloss"> only when you both agree.</span>
             </h1>
             <p
-              className="rise rise-3 mx-auto mt-6 max-w-2xl text-lg font-light leading-relaxed sm:text-xl"
+              className="rise rise-3 mx-auto mt-4 max-w-2xl text-lg font-light leading-relaxed sm:text-xl"
               style={{ color: TEXT_SOFT }}
             >
               Privacy-first, genotype-aware dating. Your genotype stays private until you both consent.
             </p>
 
-            <div className="rise rise-3 mt-8 flex flex-wrap items-center justify-center gap-4">
+            <div className="rise rise-3 mt-5 flex flex-wrap items-center justify-center gap-2 lg:justify-start">
               {trustBadges.map((badge) => (
                 <span key={badge} className="trust-pill rounded-full px-4 py-1.5 text-xs font-medium tracking-wide">
                   {badge}
@@ -1209,26 +1165,31 @@ export default function Home() {
             <PremiumPanel
               id="waitlist"
               luxe
-              className="rise rise-3 mx-auto mt-12 max-w-xl p-6 sm:p-8"
+              className="rise rise-3 mx-auto mt-6 max-w-xl p-4 sm:p-5 lg:mx-0"
               style={{ scrollMarginTop: "6rem" }}
             >
               <CornerAccents />
-              <DiamondRule className="mb-6" />
+              <DiamondRule className="mb-3" />
               <SectionLabel>Early access</SectionLabel>
               <WaitlistForm inputId="waitlist-email-hero" />
               <p className="mt-4 text-xs font-light tracking-wide" style={{ color: TEXT_SOFT }}>
-                No spam. Private by design
+                We use your email for launch updates. <a href="/privacy" className="underline" style={{ color: "#806019" }}>Privacy Policy</a>.
               </p>
             </PremiumPanel>
-            <p className="rise rise-3 mt-4 text-sm leading-relaxed" style={{ color: TEXT_SOFT }}>
+            <p className="rise rise-3 mt-3 text-sm leading-relaxed" style={{ color: TEXT_SOFT }}>
               Be among the first to experience GenoMatch when we launch.
             </p>
+            </div>
+            <figure className="rise rise-3 mx-auto min-w-0 w-full max-w-[660px]">
+              <Image src="/genomatch-product-preview.webp" alt="Illustrative preview of two GenoMatch phones: a dating profile and mutual genotype-sharing consent card" width={1320} height={880} sizes="(max-width: 1023px) 100vw, 50vw" priority className="w-full rounded-2xl shadow-sm" />
+              <figcaption className="mt-2 text-center text-xs" style={{ color: TEXT_SOFT }}>Illustrative product preview · Coming soon</figcaption>
+            </figure>
           </div>
 
-          <DiamondRule className="relative mx-auto mt-14 max-w-md" />
+          <DiamondRule className="relative mx-auto mt-8 max-w-md" />
         </section>
 
-        <section className="relative overflow-hidden px-6 py-24 lg:px-8 lg:py-32" style={{ background: statsAmbient }}>
+        <section className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16" style={{ background: statsAmbient }}>
           <div
             className="pointer-events-none absolute inset-x-0 top-0 h-20"
             style={{ background: `linear-gradient(180deg, ${CREAM}, transparent)` }}
@@ -1264,10 +1225,10 @@ export default function Home() {
                 className="max-w-3xl text-3xl font-bold leading-tight sm:text-4xl lg:text-5xl"
                 style={{ ...headingStyle, color: LOGO_RED }}
               >
-                The conversation that changes everything.
+                Why genotype awareness matters.
               </h2>
               <p className="mt-4 max-w-2xl text-base leading-relaxed sm:text-lg" style={{ color: TEXT_SOFT }}>
-                The facts that inspired us to build GenoMatch.
+                Reliable information supports informed, respectful choices.
               </p>
             </Reveal>
             <Reveal delay={120} className="mt-14 grid gap-6 sm:grid-cols-3 lg:mt-20 lg:gap-8">
@@ -1307,7 +1268,7 @@ export default function Home() {
                     target="_blank"
                     rel="noopener noreferrer"
                     className="link-refined underline decoration-[rgba(212,175,55,0.45)] underline-offset-2"
-                    style={{ color: LOGO_GOLD }}
+                    style={{ color: '#806019' }}
                   >
                     {source.publisher}
                     {source.year ? ` (${source.year})` : ""}
@@ -1319,7 +1280,7 @@ export default function Home() {
           </div>
         </section>
 
-        <section className="relative overflow-hidden px-6 py-24 lg:px-8 lg:py-28" style={{ backgroundColor: CREAM }}>
+        <section className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16" style={{ backgroundColor: CREAM }}>
           <div
             className="pointer-events-none absolute inset-0"
             style={{ background: `radial-gradient(ellipse 50% 60% at 72% 50%, rgba(212,175,55,0.07) 0%, transparent 65%)` }}
@@ -1333,7 +1294,7 @@ export default function Home() {
                 Your connection comes first.
               </h2>
               <p className="mx-auto mt-5 max-w-md leading-relaxed" style={{ color: TEXT_SOFT }}>
-                Genotype is private during discovery. After a mutual match, you can request sharing. Only when both people agree can they view educational inheritance estimates; either can withdraw at any time.
+                Our planned release keeps genotype private during discovery. After a mutual match, both people must agree before sharing. Either can withdraw access at any time.
               </p>
               <p className="mx-auto mt-4 max-w-md text-sm leading-relaxed" style={{ color: METALLIC_STEEL }}>
                 Launching soon on iOS and Android.
@@ -1354,7 +1315,7 @@ export default function Home() {
 
         <section
           id="how-it-works"
-          className="relative overflow-hidden px-6 py-24 lg:px-8 lg:py-32"
+          className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16"
           style={{ backgroundColor: CREAM }}
         >
           <MeshBackdrop idPrefix="how" className="pointer-events-none absolute right-0 top-0 h-72 w-72 opacity-20" />
@@ -1413,7 +1374,7 @@ export default function Home() {
 
         {/* FAQ Section - AEO */}
         <section
-          className="relative overflow-hidden px-6 py-24 lg:px-8 lg:py-28"
+          className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16"
           style={{ background: `linear-gradient(180deg, ${CREAM} 0%, ${CREAM} 100%)` }}
         >
           <BrandMark
@@ -1455,7 +1416,7 @@ export default function Home() {
         </section>
 
         <section
-          className="relative overflow-hidden px-6 py-20 lg:px-8 lg:py-24"
+          className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16"
           style={{ background: creamWash }}
         >
           <MeshBackdrop idPrefix="quote" className="pointer-events-none absolute inset-0 h-full w-full opacity-[0.14]" />
@@ -1485,7 +1446,7 @@ export default function Home() {
           </Reveal>
         </section>
 
-        <section className="relative overflow-hidden px-6 py-20 lg:px-8 lg:py-28" style={{ backgroundColor: CREAM }}>
+        <section className="relative overflow-hidden px-5 py-12 lg:px-8 lg:py-16" style={{ backgroundColor: CREAM }}>
           <div
             className="pointer-events-none absolute inset-0"
             style={{ background: `radial-gradient(ellipse 55% 45% at 50% 50%, rgba(212,175,55,0.04) 0%, transparent 65%)` }}
@@ -1494,18 +1455,18 @@ export default function Home() {
           <HelixField className="pointer-events-none absolute bottom-4 left-1/2 w-56 -translate-x-1/2 opacity-25" />
           <Reveal className="relative mx-auto max-w-6xl">
             <div className="grid items-center gap-12 lg:grid-cols-2 lg:gap-16">
-              <div className="relative mx-auto w-full max-w-[300px] sm:max-w-[340px] lg:mx-0">
+              <div className="relative mx-auto w-full max-w-[360px] sm:max-w-[400px] lg:mx-auto">
                 <div
                   className="pointer-events-none absolute -inset-10"
                   style={{ background: `radial-gradient(circle, rgba(212,175,55,0.14) 0%, transparent 68%)` }}
                   aria-hidden
                 />
                 <Image
-                  src="/genomatch-og-v2.png"
-                  alt="GenoMatch red and gold brand mark"
-                  width={1200}
-                  height={630}
-                  sizes="(max-width: 1024px) 300px, 340px"
+                  src="/genomatch-coming-soon-lifestyle.webp"
+                  alt="Illustrative GenoMatch launch campaign image with two adults and a branded smartphone"
+                  width={880}
+                  height={1100}
+                  sizes="(max-width: 1024px) 360px, 400px"
                   className="relative w-full rounded-2xl"
                   style={{ boxShadow: shadowDeep }}
                 />

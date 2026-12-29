@@ -53,19 +53,19 @@ export default function Blog() {
       />
       <SiteHeader />
 
-      <section style={{ background: HERO_SURFACE, padding: '80px 24px', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
+      <section style={{ background: HERO_SURFACE, padding: 'clamp(36px, 5vw, 56px) 24px', textAlign: 'center', position: 'relative', overflow: 'hidden' }}>
         <GenoCrest size={200} idPrefix="blog-hero-l" className="hidden sm:block" style={{ position: 'absolute', left: '-64px', top: '50%', transform: 'translateY(-50%)', opacity: 0.1, pointerEvents: 'none' }} />
         <GenoCrest size={200} idPrefix="blog-hero-r" className="hidden sm:block" style={{ position: 'absolute', right: '-64px', top: '50%', transform: 'translateY(-50%)', opacity: 0.1, pointerEvents: 'none' }} />
-        <p style={{ color: LOGO_GOLD, fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '16px' }}>THE GENOMATCH BLOG</p>
+        <p style={{ color: '#806019', fontSize: '11px', letterSpacing: '3px', fontFamily: BODY, marginBottom: '16px' }}>THE GENOMATCH BLOG</p>
         <h1 style={{ color: LOGO_RED, fontSize: 'clamp(2rem, 5vw, 3rem)', fontWeight: 700, maxWidth: '700px', margin: '0 auto 16px', lineHeight: 1.2 }}>
           Genotype education for intentional singles
         </h1>
         <p style={{ color: METALLIC_STEEL, fontSize: '17px', maxWidth: '500px', margin: '0 auto', lineHeight: 1.7, fontFamily: BODY }}>
-          Science, love, and the conversations that protect your future family.
+          Reliable information and respectful conversations for meaningful relationships.
         </p>
       </section>
 
-      <section style={{ padding: '80px 24px', maxWidth: '900px', margin: '0 auto' }}>
+      <section style={{ padding: 'clamp(36px, 5vw, 56px) 24px', maxWidth: '900px', margin: '0 auto' }}>
         <div style={{ display: 'grid', gap: '32px' }}>
           {BLOG_POSTS.map((post) => (
             <Link key={post.slug} href={`/blog/${post.slug}`} style={{ textDecoration: 'none' }}>
@@ -76,7 +76,7 @@ export default function Blog() {
                 </div>
                 <h2 style={{ color: LOGO_RED, fontSize: 'clamp(1.2rem, 3vw, 1.6rem)', fontWeight: 700, marginBottom: '12px', lineHeight: 1.3 }}>{post.title}</h2>
                 <p style={{ color: TEXT_SOFT, fontSize: '16px', lineHeight: 1.7, fontFamily: BODY, marginBottom: '20px' }}>{post.description}</p>
-                <span style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: BODY, fontWeight: 700 }}>Read article →</span>
+                <span style={{ color: '#806019', fontSize: '14px', fontFamily: BODY, fontWeight: 700 }}>Read article →</span>
               </div>
             </Link>
           ))}
@@ -86,7 +86,7 @@ export default function Blog() {
       </section>
 
       <footer style={{ background: WHITE, padding: '40px 24px', textAlign: 'center', borderTop: '1px solid rgba(200,16,46,0.1)' }}>
-        <p style={{ color: LOGO_GOLD, fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
+        <p style={{ color: '#806019', fontSize: '14px', fontFamily: 'Georgia, serif', fontStyle: 'italic', marginBottom: '8px' }}>Find love first. Share your genotype only when you both agree.</p>
         <p style={{ color: TEXT_SOFT, fontSize: '12px', fontFamily: BODY }}>© {new Date().getFullYear()} GenoMatch Ltd · RC No. 9236521 · Nigeria</p>
       </footer>
     </div>

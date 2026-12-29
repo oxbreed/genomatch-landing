@@ -1,8 +1,6 @@
 import type { Metadata } from "next";
-import { Suspense } from "react";
 import { Geist, Geist_Mono } from "next/font/google";
 import JsonLd from "./components/JsonLd";
-import ScdNewsTicker from "./components/ScdNewsTicker";
 import { siteGraphJsonLd } from "@/lib/seo/json-ld";
 import { rootMetadata } from "@/lib/seo/metadata";
 import "./globals.css";
@@ -38,9 +36,6 @@ export default function RootLayout({
           Coming soon. Product features described here refer to our planned public release.
         </div>
         {children}
-        <Suspense fallback={null}>
-          <ScdNewsTicker />
-        </Suspense>
       </body>
     </html>
   );
