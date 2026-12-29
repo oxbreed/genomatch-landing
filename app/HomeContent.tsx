@@ -118,7 +118,13 @@ function PageStyles() {
         .nav-glass { animation: none; }
         .gm-wordmark-text { animation: none; }
         .headline-gloss { animation: none; }
-        .gold-accent { color: #806019; -webkit-text-fill-color: #806019; }
+        .gold-accent { animation: none; }
+        .card-lift:hover { transform: none; }
+        .faq-answer { animation: none; }
+        .faq-icon { transition: none; }
+        .mobile-menu { animation: none; }
+      }
+      .gold-accent { color: #806019; -webkit-text-fill-color: #806019; }
       .headline-gloss {
         color: ${LOGO_RED};
         background: linear-gradient(
