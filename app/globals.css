@@ -33,7 +33,7 @@ html {
   left: 0;
   top: 0;
   z-index: 9999;
-  outline: 2px solid #d4af37;
+  outline: 2px solid #806019;
   outline-offset: 2px;
 }
 
@@ -41,7 +41,6 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: var(--font-geist-sans), system-ui, sans-serif;
-  padding-bottom: 3rem;
 }
 
 /* Site-wide sliding sickle cell news ticker */
@@ -486,7 +485,7 @@ body {
 }
 .gm-btn:focus-visible,
 .gm-link:focus-visible {
-  outline: 2px solid #d4af37;
+  outline: 2px solid #806019;
   outline-offset: 3px;
 }
 @media (prefers-reduced-motion: reduce) {

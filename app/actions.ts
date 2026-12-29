@@ -41,7 +41,7 @@ function getSupabase() {
 }
 
 export async function joinWaitlist(email: string) {
-  const trimmed = email?.trim().toLowerCase() ?? ''
+  const trimmed = typeof email === 'string' ? email.trim().toLowerCase() : ''
   if (!trimmed || trimmed.length > 254 || !EMAIL_RE.test(trimmed)) {
     return { success: false, message: 'Please enter a valid email address.' }
   }
@@ -59,7 +59,7 @@ export async function joinWaitlist(email: string) {
 
   if (error) {
     if (error.code === '23505') {
-      return { success: false, message: 'You are already on the waitlist!' }
+      return { success: true, message: "You're on the list! We'll be in touch." }
     }
     return { success: false, message: 'Something went wrong. Please try again.' }
   }
@@ -72,9 +72,9 @@ export async function submitPartnerEnquiry(
   email: string,
   message: string
 ) {
-  const trimmedOrg = organisation?.trim() ?? ''
-  const trimmedEmail = email?.trim().toLowerCase() ?? ''
-  const trimmedMessage = message?.trim() ?? ''
+  const trimmedOrg = typeof organisation === 'string' ? organisation.trim() : ''
+  const trimmedEmail = typeof email === 'string' ? email.trim().toLowerCase() : ''
+  const trimmedMessage = typeof message === 'string' ? message.trim() : ''
 
   if (!trimmedOrg || trimmedOrg.length > MAX_ORG_LENGTH) {
     return { success: false, message: 'Please enter your organisation name.' }
@@ -111,7 +111,7 @@ export async function submitPartnerEnquiry(
     }
   }
 
-  return { success: true, message: 'Thank you for reaching out. We will be in touch within 48 hours.' }
+  return { success: true, message: 'Thank you for reaching out. We will be in touch.' }
 }
 
 export async function submitContactEnquiry(
@@ -119,9 +119,9 @@ export async function submitContactEnquiry(
   email: string,
   message: string
 ) {
-  const trimmedName = name?.trim() ?? ''
-  const trimmedEmail = email?.trim().toLowerCase() ?? ''
-  const trimmedMessage = message?.trim() ?? ''
+  const trimmedName = typeof name === 'string' ? name.trim() : ''
+  const trimmedEmail = typeof email === 'string' ? email.trim().toLowerCase() : ''
+  const trimmedMessage = typeof message === 'string' ? message.trim() : ''
 
   if (!trimmedName || trimmedName.length > MAX_NAME_LENGTH) {
     return { success: false, message: 'Please enter your name.' }
@@ -158,5 +158,5 @@ export async function submitContactEnquiry(
     }
   }
 
-  return { success: true, message: 'Thank you for getting in touch. We will reply within 48 hours.' }
+  return { success: true, message: 'Thank you for getting in touch. We will be in touch.' }
 }

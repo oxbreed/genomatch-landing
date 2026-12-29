@@ -31,7 +31,7 @@ export default function ScdNewsPage() {
       <section
         style={{
           background: HERO_SURFACE,
-          padding: '80px 24px',
+          padding: 'clamp(36px, 5vw, 56px) 24px',
           textAlign: 'center',
         }}
       >
@@ -39,7 +39,7 @@ export default function ScdNewsPage() {
           href="/blog"
           className="gm-link"
           style={{
-            color: LOGO_GOLD,
+            color: '#806019',
             fontSize: '14px',
             fontFamily: BODY,
             textDecoration: 'none',
@@ -88,7 +88,7 @@ export default function ScdNewsPage() {
       >
         <p
           style={{
-            color: LOGO_GOLD,
+            color: '#806019',
             fontSize: '14px',
             fontFamily: 'Georgia, serif',
             fontStyle: 'italic',

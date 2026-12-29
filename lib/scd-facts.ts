@@ -12,7 +12,7 @@ export const HEALTH_SOURCES = {
     label: 'Sickle cell disease: key facts',
     publisher: 'World Health Organization',
     url: 'https://www.who.int/news-room/fact-sheets/detail/sickle-cell-disease',
-    year: '2024',
+    year: '2025',
   },
   whoWha59: {
     label: 'Sickle cell anaemia (WHA59/9)',
