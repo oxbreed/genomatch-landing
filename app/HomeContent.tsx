@@ -1177,25 +1177,25 @@ export default function Home() {
               </div>
             </div>
             <p className="rise rise-1 eyebrow-pill mb-6 inline-block rounded-full px-5 py-2 text-[0.6875rem] font-medium uppercase">
-              Genotype aware dating
+              Privacy-first, genotype-aware dating
             </p>
             <h1
               className="rise rise-2 font-bold leading-[1.04]"
               style={{
                 ...displayStyle,
                 fontWeight: 700,
-                fontSize: "clamp(2.75rem, 5.8vw, 4.35rem)",
+                fontSize: "clamp(2.25rem, 5vw, 3.8rem)",
               }}
             >
-              <span className="headline-gloss">Meaningful connections. </span>
-              <span className="gold-accent">Genotype-aware</span>
-              <span className="headline-gloss"> dating.</span>
+              <span className="headline-gloss">Find love first. </span>
+              <span className="gold-accent">Share your genotype</span>
+              <span className="headline-gloss"> only when you both agree.</span>
             </h1>
             <p
               className="rise rise-3 mx-auto mt-6 max-w-2xl text-lg font-light leading-relaxed sm:text-xl"
               style={{ color: TEXT_SOFT }}
             >
-              Meet someone you connect with. When you are both ready, have the genotype conversation privately, with mutual consent.
+              Meet someone you connect with. Your genotype stays private until you and a mutual match both choose to share.
             </p>
 
             <div className="rise rise-3 mt-8 flex flex-wrap items-center justify-center gap-4">

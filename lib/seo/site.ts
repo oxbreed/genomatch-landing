@@ -5,9 +5,9 @@ export const SITE_NAME = 'GenoMatch' as const
 export const SITE_LEGAL_NAME = 'GenoMatch Ltd' as const
 export const SITE_TAGLINE = 'Connecting Hearts. Aligning Genes.' as const
 export const SITE_DEFAULT_TITLE =
-  "GenoMatch | Private, Genotype-Aware Dating" as const
+  "GenoMatch | Privacy-First, Genotype-Aware Dating" as const
 export const SITE_DEFAULT_DESCRIPTION =
-  'GenoMatch is a dating app for adults in West Africa and the African diaspora. Connect, match and choose to share genotype privately with mutual consent.' as const
+  'Find love first. Share your genotype only when you both agree. Privacy-first, genotype-aware dating for adults in West Africa and the African diaspora.' as const
 
 export const SITE_EMAIL = 'hello@genomatch.app' as const
 export const SITE_TWITTER = '@genomatch' as const
