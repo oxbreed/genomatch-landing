@@ -867,7 +867,7 @@ function WaitlistForm({ inputId }: { inputId: string }) {
           required
           aria-required="true"
           aria-invalid={!!error}
-          aria-describedby={error ? inputId + "-error" : undefined}
+          aria-describedby={error ? inputId + "-privacy " + inputId + "-error" : inputId + "-privacy"}
           autoComplete="email"
           placeholder="Enter your email address"
           value={email}
@@ -888,6 +888,9 @@ function WaitlistForm({ inputId }: { inputId: string }) {
           {loading ? "Joining…" : "Join the Waitlist"}
         </button>
       </form>
+      <p id={inputId + "-privacy"} className="mt-3 text-xs leading-5" style={{ color: TEXT_SOFT }}>
+        We use your email for launch updates. <Link href="/waitlist-privacy" className="underline" style={{ color: "#806019" }}>Waitlist privacy notice</Link>.
+      </p>
       {error ? (
         <p id={inputId + "-error"} className="mt-2 text-sm" style={{ color: "#9E5A5A" }} role="alert" aria-live="polite">
           {error}
@@ -1172,9 +1175,6 @@ export default function Home({ newsStrip }: { newsStrip?: ReactNode }) {
               <DiamondRule className="mb-3" />
               <SectionLabel>Early access</SectionLabel>
               <WaitlistForm inputId="waitlist-email-hero" />
-              <p className="mt-4 text-xs font-light tracking-wide" style={{ color: TEXT_SOFT }}>
-                We use your email for launch updates. <a href="/privacy" className="underline" style={{ color: "#806019" }}>Privacy Policy</a>.
-              </p>
             </PremiumPanel>
             <p className="rise rise-3 mt-3 text-sm leading-relaxed" style={{ color: TEXT_SOFT }}>
               Be among the first to experience GenoMatch when we launch.

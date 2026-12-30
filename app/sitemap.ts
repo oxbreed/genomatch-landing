@@ -15,8 +15,9 @@ const PAGES: Array<{
   { path: '/blog/news', lastModified: '2026-09-30', changeFrequency: 'daily', priority: 0.85 },
   { path: '/faq', lastModified: '2026-12-29', changeFrequency: 'monthly', priority: 0.85 },
   { path: '/contact', lastModified: '2026-12-29', changeFrequency: 'monthly', priority: 0.7 },
-  { path: '/privacy', lastModified: '2026-11-27', changeFrequency: 'yearly', priority: 0.4 },
-  { path: '/terms', lastModified: '2026-11-27', changeFrequency: 'yearly', priority: 0.4 },
+  { path: '/privacy', lastModified: '2026-12-30', changeFrequency: 'yearly', priority: 0.4 },
+  { path: '/waitlist-privacy', lastModified: '2026-12-30', changeFrequency: 'yearly', priority: 0.4 },
+  { path: '/terms', lastModified: '2026-12-30', changeFrequency: 'yearly', priority: 0.4 },
   { path: '/support', lastModified: '2026-12-29', changeFrequency: 'monthly', priority: 0.5 },
   { path: '/delete-account', lastModified: '2026-06-22', changeFrequency: 'yearly', priority: 0.3 },
 ]
