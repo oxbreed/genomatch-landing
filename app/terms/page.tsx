@@ -20,14 +20,13 @@ export default function TermsOfService() {
       </header>
       <main id="main-content" style={{ maxWidth: 800, margin: '0 auto', padding: '56px 24px', fontFamily: BODY, lineHeight: 1.7, color: '#0B0C0E' }}>
       <h1 style={{ fontSize: 32, fontWeight: 700, marginBottom: 8, color: '#C8102E', fontFamily: 'Georgia, serif' }}>Terms of Service</h1>
-      <p style={{ color: '#6E737C', marginBottom: 40 }}>Last updated: November 2026</p>
+      <p style={{ color: '#6E737C', marginBottom: 40 }}>Last updated: December 2026</p>
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>1. Introduction</h2>
       <p>
         Welcome to GenoMatch. These Terms of Service ("Terms") govern your access to and use of the GenoMatch mobile
         application and website (collectively, the "Service") operated by GenoMatch Ltd (RC No. 9236521) ("GenoMatch",
-        "we", "our", or "us"). GenoMatch is a genotype-aware dating app for adults 18 and over. Members share a
-        self-reported genotype so they can find compatible matches. GenoMatch does not provide medical advice; talk
+        "we", "our", or "us"). GenoMatch is preparing a privacy-first, genotype-aware dating app for adults 18 and over. The public app is coming soon; the app-specific terms below describe planned functionality, subject to release verification. The website waitlist does not create an app account. In the planned app, matched members may choose whether to share self-reported genotype information privately. GenoMatch does not provide medical advice; talk
         to a qualified health professional if you have questions about your genotype. Please read these Terms carefully
         before using the Service.
       </p>
@@ -59,9 +58,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>5. Genotype Information</h2>
       <p>
-        GenoMatch allows you to declare your genotype (AA, AS, SS, AC, or SC) for compatibility matching. Genotype
-        information you provide is declared by you and is not verified by GenoMatch as a medical or laboratory
-        result unless we expressly state otherwise in the app. GenoMatch does not provide medical advice, diagnosis,
+        In the planned app, you can declare your genotype (AA, AS, AC, SS, SC or CC) privately. Genotype information will not be shown on public profiles or used for discovery rankings or pre-match scores. After matching, both people must explicitly agree before either can view the private educational inheritance report. Either person may withdraw access at any time. Genotype information is self-reported, not a laboratory-verified result. GenoMatch does not provide medical advice, diagnosis,
         or laboratory testing. Talk to a qualified health professional if you have questions about your genotype. You
         are responsible for the accuracy of the genotype information you submit.
       </p>
@@ -88,7 +85,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>8. Matching and Communication</h2>
       <p>
-        GenoMatch may suggest potential matches based on profile information, preferences, and genotype compatibility.
+        The planned app may suggest potential matches based on profile information and preferences, without genotype-based discovery rankings or pre-match compatibility scores.
         We do not guarantee that you will find a match or that any match will result in a relationship. Messaging
         and other communication features are available between mutual matches subject to our community standards.
         You are solely responsible for your interactions with other users, both on and off the platform.
@@ -96,9 +93,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>9. Privacy</h2>
       <p>
-        Your use of GenoMatch is also governed by our Privacy Policy, which explains how we collect, use, store, and
-        share your personal data. By using the Service, you consent to our data practices as described in the
-        Privacy Policy. You may review our Privacy Policy at genomatch.app/privacy.
+        Our <Link href="/privacy" className="underline">Privacy Policy</Link> explains how we handle personal data, and the <Link href="/waitlist-privacy" className="underline">waitlist privacy notice</Link> explains the current website signup. Accepting these terms does not grant consent to share genotype information. In the planned app, that requires a separate, explicit agreement from both matched members.
       </p>
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>10. Intellectual Property</h2>
@@ -131,8 +126,7 @@ export default function TermsOfService() {
 
       <h2 style={{ color: '#C8102E', marginTop: 32, marginBottom: 12, fontSize: 22, fontWeight: 700, fontFamily: 'Georgia, serif' }}>13. Termination</h2>
       <p>
-        You may stop using GenoMatch at any time and may delete your account from Profile → Delete Account in the
-        app, or by emailing hello@genomatch.app. Deletion is immediate. We may suspend or terminate your access immediately if you breach these Terms, if we
+        You may stop using GenoMatch at any time. To leave the website waitlist, email privacy@genomatch.app. Existing app users may request account deletion by emailing hello@genomatch.app; the planned app deletion process will be confirmed before public release. We may suspend or terminate your access immediately if you breach these Terms, if we
         are required to do so by law, or if we discontinue the Service. Upon termination, your right to use the
         Service ends, but provisions that by their nature should survive (including disclaimers, limitation of
         liability, and intellectual property) will remain in effect.
